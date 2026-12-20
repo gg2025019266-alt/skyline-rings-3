@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyline Rings — 12 Rings, Valley Course, Scored Landing</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="cv" width="1280" height="800"></canvas>
+  <div id="hud">
+    <div class="panel" id="left">
+      <div class="big" id="phase">READY</div>
+      <div class="row"><span>SPD</span><b id="spd">0</b><span>kt</span></div>
+      <div class="row"><span>ALT</span><b id="alt">0</b><span>ft</span></div>
+      <div class="row"><span>V/S</span><b id="vs">0</b><span>fpm</span></div>
+      <div class="row"><span>HDG</span><b id="hdg">090°</b></div>
+      <div class="bar"><i id="thr"></i></div>
+      <div class="lbl">THROTTLE <b id="thrv">0%</b></div>
+    </div>
+    <div class="panel" id="right">
+      <div class="big" id="score">SCORE 0</div>
+      <div class="row"><span>RINGS</span><b id="rings">0 / 12</b></div>
+      <div class="row"><span>TIME</span><b id="time">0:00.0</b></div>
+      <div class="row"><span>NEXT</span><b id="next">— m</b></div>
+      <div class="row"><span>BEST</span><b id="best">—</b></div>
+      <div id="pips"></div>
+    </div>
+    <div id="msg"></div>
+    <div id="keys">W/S pitch · A/D bank · Shift/Ctrl throttle · Space boost · P pause · R restart</div>
+  </div>
+</div>
+<script src="src/game.js"></script>
+</body>
+</html>
